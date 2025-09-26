@@ -1,0 +1,1 @@
+<?php echo json_encode(['ok'=>true,'message'=>'API Turnos']);
